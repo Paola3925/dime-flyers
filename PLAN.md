@@ -69,3 +69,8 @@ Precio de venta = costo x2 x1,21 redondeado a $100 (la dueña pidió 100% más I
 Pendiente: guirnalda 10 LED broche corazón/mariposa/estrella 2 m cálida (la captura no mostraba el precio; pedírselo a la dueña).
 Flyers: 2026-11-30_guirnaldas(.jpg/_estado.jpg) y 2026-11-30_guirnaldas_pilas(.jpg/_estado.jpg). Script flyers_guirnaldas.py, fotos recortadas en assets/deco/g_*.png. Antes de publicar confirmar stock con la dueña.
 TikTok (30/11): a la audiencia le gustan los videos personales de la dueña relacionados con la iluminación (ahí comentan); alternar con videos de producto. Un video distinto por día, de 7 a 15 s.
+
+## Precios nuevos (30/11) y carga en la tienda
+Broche corazón 10 LED 2 m: costo $2.990 -> venta $7.200; broche estrella: costo $2.800 -> venta $6.800 (mariposa: falta precio y foto). Cargadas en la tienda las 7 guirnaldas navideñas nuevas (ids 104-110, categoría Luces decorativas > Guirnaldas, el broche como un solo producto con los dos modelos); el árbol de ramas LED (id 33) ya existía y pasó a $10.900.
+Velador honguitos (id 97) $21.540 y velador conejito (id 98) $39.900 (precios de venta dados por la dueña, ya en la tienda). Pendiente: capibaras (93, 94) están en $22.000 en la tienda, confirmar; flyer con honguitos y conejito.
+La dueña ofreció un video del local: pedirlo vertical, 10 a 30 s, con luces prendidas, para TikTok.
