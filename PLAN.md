@@ -63,3 +63,9 @@ Tienda: panda (id 92) reemplazado por la foto nueva sin fondo, con luz azul reto
 ## Reprogramación (sáb 28/11) tras fotos nuevas de la dueña
 Sáb 28/11 historia: veladores_infantiles_estado (publicada). Dom 29/11: nada en Instagram (recordar foto del local al estado).
 Lun 30/11 feed: 2026-11-28_veladores_infantiles (regalo de Navidad, $22.000 c/u). Mar 1/12 historia: apliques_estado. Mié 2/12 historia: veladores_figuras_estado (panda/elefante $43.000). Jue 3/12 feed: veladores_figuras o deco_solares si la dueña confirma stock y pasa precios. Vie 4/12 historia: veladores_infantiles_estado o lamparas. Luces decorativas/navideñas: esperar fotos reales + precio + stock de la dueña antes de publicar.
+
+## Guirnaldas navideñas (30/11) – material de la dueña (capturas de WhatsApp de Iris)
+Precio de venta = costo x2 x1,21 redondeado a $100 (la dueña pidió 100% más IVA). Costo -> venta: estrellas 28 LED 5 m 220V $2.800 -> $6.800; flor de cerezo 28 LED 4 m 220V $2.800 -> $6.800; abejas 28 LED 5 m 220V $3.500 -> $8.500; bolitas 20 LED 3 m a pilas $1.800 -> $4.400; flores rosa 2 m a pila $2.400 -> $5.800; corazones rosa 20 luces a pilas $2.500 -> $6.100; árbol ramas flor LED 70 cm a pila $4.500 -> $10.900.
+Pendiente: guirnalda 10 LED broche corazón/mariposa/estrella 2 m cálida (la captura no mostraba el precio; pedírselo a la dueña).
+Flyers: 2026-11-30_guirnaldas(.jpg/_estado.jpg) y 2026-11-30_guirnaldas_pilas(.jpg/_estado.jpg). Script flyers_guirnaldas.py, fotos recortadas en assets/deco/g_*.png. Antes de publicar confirmar stock con la dueña.
+TikTok (30/11): a la audiencia le gustan los videos personales de la dueña relacionados con la iluminación (ahí comentan); alternar con videos de producto. Un video distinto por día, de 7 a 15 s.
