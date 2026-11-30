@@ -74,3 +74,6 @@ TikTok (30/11): a la audiencia le gustan los videos personales de la dueña rela
 Broche corazón 10 LED 2 m: costo $2.990 -> venta $7.200; broche estrella: costo $2.800 -> venta $6.800 (mariposa: falta precio y foto). Cargadas en la tienda las 7 guirnaldas navideñas nuevas (ids 104-110, categoría Luces decorativas > Guirnaldas, el broche como un solo producto con los dos modelos); el árbol de ramas LED (id 33) ya existía y pasó a $10.900.
 Velador honguitos (id 97) $21.540 y velador conejito (id 98) $39.900 (precios de venta dados por la dueña, ya en la tienda). Pendiente: capibaras (93, 94) están en $22.000 en la tienda, confirmar; flyer con honguitos y conejito.
 La dueña ofreció un video del local: pedirlo vertical, 10 a 30 s, con luces prendidas, para TikTok.
+
+## Registro de publicaciones (30/11)
+Lun 30/11 feed publicado: 2026-11-28_veladores_figuras (panda/elefante $43.000), porque veladores_infantiles ya salió como historia el 28/11 (regla de no repetir en 3 días). Mié 2/12 historia: usar otro (p. ej. 2026-11-26_lamparas_escritorio_estado o plafones_estado); veladores_infantiles_estado puede ir el vie 4/12. Mar 1/12: apliques_estado. Sin comentarios en las últimas 24 h; mensajes directos de Instagram dan error de permisos.
