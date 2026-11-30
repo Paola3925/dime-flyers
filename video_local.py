@@ -25,10 +25,10 @@ for n,t,a,b in caps: pill(f'{OUT}/{n}.png',t,1250,bold(56))
 title(f'{OUT}/title.png'); pill(f'{OUT}/addr.png','Recta Martinoli 8791 · Córdoba',1480,med(38),accent=False)
 # tarjeta final
 c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
-center(d,'Visitanos o pedí',520,bold(80),(255,255,255)); center(d,'por WhatsApp',620,bold(100),OR)
-center(d,'351 349 8646',800,bold(96),(255,255,255)); center(d,'Recta Martinoli 8791',960,med(52),(200,200,200)); center(d,'Córdoba',1030,med(52),(200,200,200))
-center(d,'Descuento especial pagando en efectivo',1170,med(40),OR)
-lg=logo.copy(); lg.thumbnail((600,160)); d.rounded_rectangle((240,1400,840,1580),30,fill=(250,246,242)); c.paste(lg,(240+(600-lg.width)//2,1400+(180-lg.height)//2),lg); c.save(f'{OUT}/end.png')
+center(d,'Visitanos o pedí',400,bold(80),(255,255,255)); center(d,'por WhatsApp',500,bold(100),OR)
+center(d,'351 349 8646',680,bold(96),(255,255,255)); center(d,'Recta Martinoli 8791',840,med(52),(200,200,200)); center(d,'Córdoba',905,med(52),(200,200,200))
+center(d,'Horario',1130,bold(44),(255,255,255)); center(d,'Lunes a viernes de 10 a 19 h',1195,med(42),(200,200,200)); center(d,'Sábados de 10 a 13 h',1255,med(42),(200,200,200)); center(d,'Descuento especial pagando en efectivo',1340,med(40),OR)
+lg=logo.copy(); lg.thumbnail((600,160)); d.rounded_rectangle((240,1470,840,1650),30,fill=(250,246,242)); c.paste(lg,(240+(600-lg.width)//2,1470+(180-lg.height)//2),lg); c.save(f'{OUT}/end.png')
 # música: pad + arpegio suave (sintetizada, sin derechos de autor)
 SR=44100; DUR=38.0; t=np.arange(int(SR*DUR))/SR; bpm=84; beat=60/bpm
 chords=[[261.63,329.63,392.0,493.88],[220.0,261.63,329.63,392.0],[174.61,220.0,261.63,329.63],[196.0,246.94,293.66,392.0]]
