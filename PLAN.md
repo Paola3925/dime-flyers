@@ -81,6 +81,7 @@ Flyers (30/11): 2026-11-30_veladores_honguitos(.jpg/_estado.jpg) con honguito $2
 
 ## Video del local (30/11)
 La dueña mandó un recorrido del local (vertical, 52 s). Armado: video_local.py -> 2026-11-30_recorrido_local.mp4 (38 s, 1080x1920, acelerado 1,5x, rótulos por sección, dirección, música instrumental sintetizada sin derechos y tarjeta final con WhatsApp y descuento en efectivo). Falta el horario comercial: en el video el cartel está ilegible; pedirle los horarios a la dueña para agregarlos. Para TikTok recomendarle cambiar la música por un sonido de la biblioteca comercial desde la app.
+OJO (1/12): el mp4 terminado y el video original NO quedaron en el repo, así que no se pudo publicar. Regla: todo video o foto que mande la dueña y todo video terminado se suben SIEMPRE a este repo (originales en assets/originales/) en el mismo momento. Pedido a la dueña que lo reenvíe el 1/12; al recibirlo: regenerar con video_local.py, subir y publicar como reel en Instagram y en TikTok.
 Horario del local (dado por la dueña 30/11): lunes a viernes de 10 a 19 h, sábados de 10 a 13 h. Ya está en la tarjeta final del video del local; usarlo en flyers y publicaciones de Google, y los últimos días (21 a 24/12) avisar horarios.
 
 ## Cortinas y cascada (30/11) – precios de venta pasados por la dueña (captura de su WhatsApp a un cliente)
