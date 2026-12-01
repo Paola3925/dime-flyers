@@ -120,3 +120,4 @@ Material que pedirle a la dueña (concreto y corto, en cada notificación): vide
 
 ## Registro (1/12)
 Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin comentarios en 24 h. Pendiente de publicar: 2026-11-30_veladores_honguitos (sugerido mié/vie).
+- (1/12) Paola confirmó que HAY stock de honguitos ($21.540) y conejito LED ($39.900): publicar 2026-11-30_veladores_honguitos_estado mié 2/12 (historia) y el feed/ historia de regalo en la semana 3-9/12.
