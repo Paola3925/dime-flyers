@@ -117,3 +117,6 @@ Material que pedirle a la dueña (concreto y corto, en cada notificación): vide
 - Video del local (1/12): la dueña reenvió el video terminado; se corrigió la placa final con el horario nuevo -> 2026-12-01_recorrido_local.mp4. Programado: reel de Instagram mié 2/12 19:37 h y TikTok jue 3/12 20:07 h (Metricool). Versión para el estado de WhatsApp: el mismo mp4.
 - Estado de WhatsApp mar 1/12: la dueña publicó a mano el video del local (2026-12-01_recorrido_local.mp4). Quiere que los estados los maneje yo desde esta conversación; las sesiones en la nube no pueden usar su PC (lo dice la app: 'Uso del navegador no disponible en sesiones en la nube'). Propuesta: tarea programada que requiera su computadora (Claude in Chrome + WhatsApp Web).
 - (1/12) La PC de la CASA de la dueña NO sirve para controlarla: la app dice 'El procesador de esta computadora no es compatible' (falta SSE4.2). No proponer más tareas en esa PC. Va a probar con la PC del negocio; mientras tanto los estados siguen a mano (archivo listo cada día).
+
+## Registro (1/12)
+Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin comentarios en 24 h. Pendiente de publicar: 2026-11-30_veladores_honguitos (sugerido mié/vie).
