@@ -133,3 +133,4 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 - Guirnaldas solares lineales: dijo que está ok, pero no pasó lista ni precios (queda por aclarar si hay algo para cargar).
 - Capibaras (93 y 94): $22.000 confirmado.
 - Pendiente: ok explícito para cargar en la tienda y armar flyers de cortinas (111-115) y cascada.
+- (2/12) Guirnaldas solares lineales de la dueña: abeja, estrella, gotitas de cristal/pelotitas, mariposas, arroz. Ya están en el repo/flyer deco_solares con precio de venta: abejas solar 7 m $26.600, estrellas solar 5 m $14.500, gotas solar 5 m $16.500, arroz 10 m 220 V $8.700 (esa no es solar). En Topluva (luz-solar) hay además "750 Guirnalda 50 LED Bolita solar/USB recargable cálida 5 m" (en stock), gota grande 80 LED 10 m y estrella 80 LED 10 m (sin stock); no apareció mariposa solar. Topluva no muestra precios públicos: falta precio de venta de pelotitas y mariposas (pedirle a la dueña, foto real también).
