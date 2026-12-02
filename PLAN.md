@@ -126,3 +126,10 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 - Estado WhatsApp mié 2/12: 2026-11-30_veladores_honguitos_estado + 2026-11-30_guirnaldas_estado (stock de guirnaldas a confirmar por la dueña). TikTok 2/12: video nuevo 2026-12-02_veladores_honguitos_conejito.mp4 (12 s, música sintetizada; script video_honguitos_conejito.py), la dueña lo sube a mano. TikTok jue 3/12 20:07: recorrido del local (Metricool).
 - Seguimiento TikTok (2/12): 38 seguidores, 0 ganados en 14 días, bio link 0 clics, vistas de perfil ~2 por día. Videos del 1/12: guirnaldas esferas 75 vistas/3,4 s promedio/8% completo; el de 14:56 86 vistas. Mejor del mes: 2/11 con 384 vistas. Único comentario histórico (16/11, celia.rotunno: "Bellas las dos") sin respuesta.
 - (2/12) Paola ya había subido a su estado de WhatsApp las guirnaldas el 1/12 (2026-11-30_guirnaldas_estado, vigente hoy): NO repetirlas; el 2/12 va honguitos_estado + plafones_estado. Anotar siempre lo que ella dice que subió. TikTok desde 2/12: lo programo yo por Metricool (2/12 20:21 honguitos_conejito); el aviso diario de la mañana solo trae los estados de WhatsApp.
+
+## Respuestas de la dueña (2/12)
+- Cortina 3x3 de 16 tiras (id 114, $36.800): lo que figura en Topluva está bien; no hay más que confirmar de voltaje.
+- Broche mariposa = mismo producto y mismo precio que el broche corazón ($7.200). No tiene la mariposa, solo los corazones: no pedir más foto ni precio de mariposa.
+- Guirnaldas solares lineales: dijo que está ok, pero no pasó lista ni precios (queda por aclarar si hay algo para cargar).
+- Capibaras (93 y 94): $22.000 confirmado.
+- Pendiente: ok explícito para cargar en la tienda y armar flyers de cortinas (111-115) y cascada.
