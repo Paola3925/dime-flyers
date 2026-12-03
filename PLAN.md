@@ -142,3 +142,4 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 ## Registro (3/12)
 - Estado WhatsApp jue 3/12 sugerido: deco_solares_estado + 2026-11-28_veladores_figuras_estado. TikTok 3/12: recorrido del local, Metricool 20:07 (ya programado).
 - Seguimiento TikTok (3/12): honguitos/conejito (2/12) 70 vistas, 0 likes, 1,26 s promedio, 0% completo. Mejor del mes (ventana de 30 días de Windsor): 10/11 con 352 vistas. Guirnaldas esferas 1/12: 128 vistas, 3,24 s, 7,5% completo. 38 seguidores, 0 ganados en 14 días, bio link 0 clics. Comentario pendiente: celia.rotunno 16/11 "Bellas las dos".
+- (3/12) Paola: en TikTok los videos donde aparece ella o Diego tienen más vistas. Priorizar videos con Paola o Diego mostrando productos y pedírselos seguido (10-15 s, luz prendida). Todo lo que le llega a Paola, incluido el resumen final de cada sesión, va en castellano.
