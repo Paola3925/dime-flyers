@@ -16,7 +16,7 @@ def flyer(foto):
     pw,ph=960,720; h=int(foto.width*ph/pw); y0=110
     c.paste(foto.crop((0,y0,foto.width,y0+h)).resize((pw,ph),Image.LANCZOS),(60,250),rmask((pw,ph)))
     d.rounded_rectangle((60,990,1020,1160),28,fill=CREAM)
-    d.text((90,1008),'Aplique de pared',font=bold(40),fill=DARK)
+    d.text((90,1008),'Aplique Cuadro',font=bold(40),fill=DARK)
     d.text((90,1060),'marco cuadrado negro + lámpara vintage',font=med(28),fill=(90,90,90))
     d.text((90,1104),'¿Te gusta para tu casa? Consultanos.',font=bold(26),fill=(222,118,10))
     d.rounded_rectangle((60,1186,1020,1316),30,fill=OR)
@@ -33,7 +33,7 @@ def video(foto,estado,out):
         x=(im.width-W)//2; y=int((im.height-H)*0.3); c=im.crop((x,y,x+W,y+H)).convert('RGBA')
         ov=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov); A=int(255*a)
         d.rectangle((0,1500,W,H),fill=(20,20,20,int(200*a))); d.rectangle((60,1550,150,1556),fill=OR+(A,))
-        d.text((60,1575),'ASÍ QUEDÓ',font=bold(96),fill=(255,255,255,A)); d.text((62,1700),'Aplique de pared · Dime',font=med(40),fill=OR+(A,))
+        d.text((60,1575),'ASÍ QUEDÓ',font=bold(96),fill=(255,255,255,A)); d.text((62,1700),'Aplique Cuadro · Dime',font=med(40),fill=OR+(A,))
         return Image.alpha_composite(c,ov).convert('RGB')
     for i in range(195): put(frame(1.0+0.12*i/195,min(1,max(0,(i-20)/20))))
     last=frame(1.12,1)
