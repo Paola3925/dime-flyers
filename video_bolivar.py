@@ -57,8 +57,8 @@ def photo_clip(name,src,dur,z0=1.0,z1=1.12,ovl=None,focus=0.5,fit_blur=False):
         fr.save(f'{TMP}/{name}_{i:04d}.jpg',quality=92)
     run('-framerate',str(FPS),'-i',f'{TMP}/{name}_%04d.jpg','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',f'{TMP}/{name}.mp4')
 
-def video_clip(name,src,ss,dur,ovl=None,ovl_from=0.3,extra=''):
-    vf=f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1{extra}'
+def video_clip(name,src,ss,dur,ovl=None,ovl_from=0.3,extra='',pre=''):
+    vf=f'{pre}scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1{extra}'
     if ovl is not None:
         ovl.save(f'{TMP}/{name}_ov.png')
         run('-ss',str(ss),'-t',str(dur),'-i',src,'-loop','1','-i',f'{TMP}/{name}_ov.png','-filter_complex',
@@ -78,6 +78,11 @@ LUZ=overlay(('¡SE HIZO\nLA LUZ!','Reflectores LED 300 W · Dime'),pos='top')
 video_clip('s3',O+'encendido.mp4',5.5,3.9,LUZ,ovl_from=2.6)  # corta antes de que se vea el trapo en el piso
 # 4) Recorrida con las luces prendidas (4,5 s)
 video_clip('s4',O+'recorrida_luces.mp4',0.0,2.4,LUZ,ovl_from=0)  # después de 2,4 s aparece el balde
+# 4b) Encestada (pedido de la dueña): recorte de la parte de arriba (aro) para que NO aparezcan los perros
+#     (están solo en el 25 % de abajo del cuadro), en cámara lenta, con placa.
+ARO=os.environ.get('ARO_SRC','/tmp/vbol_aro_src.mp4')  # el original no se guarda en el repo (tiene a las mascotas)
+video_clip('s4b',ARO,0.0,4.1,overlay(('CADA DOBLE,\nBIEN ILUMINADO','Reflectores LED 300 W · Dime')),ovl_from=0.2,
+           pre='crop=777:1382:303:0,setpts=1.6*PTS,')
 # 5) Diego: 5,2 s en cámara (antes de que aparezca el balde) y su voz sigue sobre tomas sin balde
 DIEGO_T=None
 video_clip('s5a',O+'diego_sombras.mp4',0.0,5.2,extra=',eq=brightness=0.02:contrast=1.05,unsharp=5:5:0.8')
@@ -100,7 +105,7 @@ def end_card():
 ec=end_card(); ec.save(TMP+'/end.png')
 run('-loop','1','-i',TMP+'/end.png','-t','4','-vf',f'fps={FPS},fade=in:st=0:d=0.4','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p',TMP+'/s7.mp4')
 
-order=['s1','s2a','s2b','s2c','s3','s4','s5a','s5b','s6','s7']
+order=['s1','s2a','s2b','s2c','s3','s4','s4b','s5a','s5b','s6','s7']
 durs=[]
 for s in order:
     out=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f'{TMP}/{s}.mp4'],capture_output=True,text=True).stdout
