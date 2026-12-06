@@ -1,0 +1,29 @@
+# Aviso de horario feriado: lunes 7/12/2026 abierto de 10 a 13 h (dato de la dueña). Uso: python3 flyer_feriado_7dic.py
+import os,sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from PIL import Image, ImageDraw
+import flyers_deco as fd
+from flyers_deco import bold,med,logo,BG,OR,CREAM
+HERE=fd.HERE; DARK=(20,20,20); W,H=1080,1350
+def center(d,y,t,f,fill):
+    d.text(((W-d.textlength(t,font=f))/2,y),t,font=f,fill=fill)
+def flyer():
+    c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
+    d.rectangle((60,60,150,66),fill=OR)
+    d.text((60,84),'HORARIO',font=bold(96),fill=(255,255,255))
+    d.text((60,186),'DE FERIADO',font=bold(96),fill=OR)
+    d.rounded_rectangle((60,360,1020,940),40,fill=CREAM)
+    center(d,410,'LUNES',bold(110),DARK)
+    center(d,530,'7 DE DICIEMBRE',bold(82),DARK)
+    center(d,660,'abrimos de',med(52),(90,90,90))
+    center(d,740,'10 a 13 h',bold(130),(222,118,10))
+    center(d,990,'Pagando en EFECTIVO tenés descuento especial',bold(32),OR)
+    center(d,1050,'Compras online: tinyurl.com/Dimeilumina',med(30),(215,215,215))
+    d.rounded_rectangle((60,1150,1020,1316),30,fill=OR)
+    lg=logo.copy(); lg.thumbnail((280,86)); d.rounded_rectangle((78,1170,378,1296),20,fill=CREAM); c.paste(lg,(78+(300-lg.width)//2,1170+(126-lg.height)//2),lg)
+    d.text((415,1168),'Pedí por WhatsApp',font=med(30),fill=DARK); d.text((415,1204),'351 349 8646',font=bold(50),fill=DARK)
+    d.text((415,1268),'Recta Martinoli 8791 · Córdoba',font=med(24),fill=DARK)
+    return c
+if __name__=='__main__':
+    f=flyer(); f.save(f'{HERE}/2026-12-05_feriado_lunes7.jpg',quality=95)
+    fd.story(f,'TE ESPERAMOS EL FERIADO').save(f'{HERE}/2026-12-05_feriado_lunes7_estado.jpg',quality=95)
