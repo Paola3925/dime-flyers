@@ -8,19 +8,19 @@ from flyers_deco import bold,med,cover,logo,BG,OR,CREAM
 HERE=fd.HERE; C=HERE+'/assets/candil/'; A=fd.A
 SETS={
  'lamparas_escritorio':('LÁMPARAS DE ESCRITORIO','Para estudiar, trabajar o leer',[
-   ('79_l_mpara_de_escritorio_pipo_mesa.jpg','Lámpara Pipo Mesa','Base, E27, brazo flexible','$78.400'),
-   ('80_l_mpara_de_escritorio_pipo_pinza.jpg','Lámpara Pipo Pinza','Pinza, E27, brazo flexible','$78.400'),
-   ('81_l_mpara_de_escritorio_tablero.jpg','Lámpara Tablero','Articulada, chapa de acero','$107.300'),
-   ('82_l_mpara_de_escritorio_serena.jpg','Lámpara Serena','E27, estructura de madera','$125.600')]),
+   ('79_l_mpara_de_escritorio_pipo_mesa.jpg','Lámpara Pipo Mesa','Base, E27, brazo flexible','$48.400'),
+   ('80_l_mpara_de_escritorio_pipo_pinza.jpg','Lámpara Pipo Pinza','Pinza, E27, brazo flexible','$48.400'),
+   ('81_l_mpara_de_escritorio_tablero.jpg','Lámpara Tablero','Articulada, chapa de acero','$66.300'),
+   ('82_l_mpara_de_escritorio_serena.jpg','Lámpara Serena','E27, estructura de madera','$77.500')]),
  'veladores':('VELADORES','Luz suave para tu mesa de luz',[
-   ('87_l_mpara_de_mesa_recargable_softy.jpg','Velador Softy','Recargable, luz arriba y abajo','$44.900'),
-   ('88_l_mpara_de_mesa_recargable_spicy.jpg','Velador Spicy','Recargable, luz arriba y abajo','$46.600'),
-   ('89_l_mpara_de_mesa_recargable_indu.jpg','Velador Indu','Recargable, 36 cm, regulable','$89.400'),
+   ('87_l_mpara_de_mesa_recargable_softy.jpg','Velador Softy','Recargable, luz arriba y abajo','$27.700'),
+   ('88_l_mpara_de_mesa_recargable_spicy.jpg','Velador Spicy','Recargable, luz arriba y abajo','$28.800'),
+   ('89_l_mpara_de_mesa_recargable_indu.jpg','Velador Indu','Recargable, 36 cm, regulable','$55.200'),
    (A+'petit_cobre-colores.png','Velador Petit','Táctil, aluminio cobre','$36.300')]),
  'apliques':('APLIQUES DE CABECERA','Leé tranquilo sin ocupar la mesa de luz',[
-   ('83_aplique_de_cabecera_fiona_e14.jpg','Aplique Fiona','E14, estructura de madera','$54.100'),
-   ('85_aplique_de_cabecera_led_aki.jpg','Aplique LED Aki','LED 5 W, aluminio','$102.300'),
-   ('86_aplique_de_cabecera_led_neo.jpg','Aplique LED Neo','LED 6,5 W, aluminio','$114.000')]),
+   ('83_aplique_de_cabecera_fiona_e14.jpg','Aplique Fiona','E14, estructura de madera','$33.400'),
+   ('85_aplique_de_cabecera_led_aki.jpg','Aplique LED Aki','LED 5 W, aluminio','$63.100'),
+   ('86_aplique_de_cabecera_led_neo.jpg','Aplique LED Neo','LED 6,5 W, aluminio','$70.400')]),
 }
 def photo(path,w,h):
     im=Image.open(path if path.startswith('/') else C+path).convert('RGB')

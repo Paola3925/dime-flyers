@@ -4,6 +4,11 @@ Negocio: Recta Martinoli 8791, Córdoba. WhatsApp 351 349 8646. Instagram @dime_
 Tienda online (usar SIEMPRE este link corto en captions y mensajes): https://tinyurl.com/Dimeilumina  (el original es https://claude.ai/artifact/5dZ5V7nhw8FvUB4SeBL7b7). Nombre de la tienda: Dime Iluminación.
 Promo diciembre: descuento especial pagando en EFECTIVO (no inventar porcentaje).
 
+## PRECIOS: MANDA LA TIENDA (corrección de la dueña, 9/12)
+Antes de publicar cualquier precio, verificarlo en la tienda (leer el artifact https://claude.ai/artifact/5dZ5V7nhw8FvUB4SeBL7b7 con la herramienta Artifact). OJO: al final del script de la página hay ajustes que pisan el precio de P.push (p. ej. PRECIOS_CANDIL): vale el precio final que ve el cliente (ejecutar el script o leer esos ajustes). Si este plan y la tienda difieren, vale la tienda. Si no se puede leer la tienda, publicar "Consultá precio".
+Candil vigentes al 9/12: Pipo Mesa y Pinza $48.400, Tablero $66.300, Serena $77.500, Bonnie $62.900, Fiona $33.400, Aki $63.100, Neo $70.400, Softy $27.700, Spicy $28.800, Indu $55.200, Petit $36.300. Los precios Candil que figuran más abajo (26/11) están viejos. La tienda muestra Softy, Spicy e Indu solo en negro y gris.
+Kermés solar: la tienda dice 6 m (flyer actualizado a 6 m); a confirmar con la dueña.
+
 ## Productos y precios de venta (IVA incluido)
 - Colgante Hersh soga y metal: $62.900 (assets/hersh_armado.jpg, hersh_kit.png)
 - Colgante Mann blanco: $71.200 (mann_blanco.png, mann_ambiente.png)
@@ -41,9 +46,9 @@ TikTok (desde 1/12 lo publico yo por Metricool, ver sección "Metricool" al fina
 
 ## Productos Candil en la tienda (ids 79-89) – flyers listos con precio (26/11)
 Ya están en la tienda con precio de venta, se publican CON precio (los precios son los de la tienda; no inventar otros). Script: flyers_candil.py (datos y fotos en assets/candil/).
-- 2026-11-26_lamparas_escritorio(.jpg/_estado.jpg): Pipo Mesa $78.400, Pipo Pinza $78.400, Tablero $107.300, Serena $125.600.
-- 2026-11-26_veladores(.jpg/_estado.jpg): Softy $44.900, Spicy $46.600, Indu $89.400, Petit táctil $36.300.
-- 2026-11-26_apliques(.jpg/_estado.jpg): Fiona $54.100, Aki $102.300, Neo $114.000. (Bonnie LED dimerizable $101.800 quedó afuera: sumarla en un próximo flyer.)
+- 2026-11-26_lamparas_escritorio(.jpg/_estado.jpg): Pipo Mesa $48.400, Pipo Pinza $48.400, Tablero $66.300, Serena $77.500.
+- 2026-11-26_veladores(.jpg/_estado.jpg): Softy $27.700, Spicy $28.800, Indu $55.200, Petit táctil $36.300.
+- 2026-11-26_apliques(.jpg/_estado.jpg): Fiona $33.400, Aki $63.100, Neo $70.400. (Bonnie LED dimerizable $62.900 quedó afuera: sumarla en un próximo flyer.)
 Orden sugerido (historias): vie 27/11 lamparas_escritorio_estado; sáb 28/11 veladores_estado; mar 1/12 apliques_estado. Las versiones feed (1080x1350) sirven como reemplazo de lunes/jueves si falta confirmar stock de las luces decorativas. En las historias de regalo (semana 3-9/12) reutilizar veladores.
 
 ## Regla de la dueña (26/11): todo lo que se carga en la tienda también va a las redes
@@ -191,3 +196,4 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 - Mié 9/12 (18:45) historia IG publicada (media 18034632968690963): 2026-12-09_escritorio_regalo_estado (Pipo Mesa/Pinza $78.400, Tablero $107.300, Serena $125.600; script flyer_escritorio_regalo.py). Feed 1080x1350: 2026-12-09_escritorio_regalo.jpg. No repetir lámparas de escritorio hasta el 13/12. Sin flyers de la PC; sin comentarios en IG (29 días); DMs sin permiso (Windsor). Reel arbolito pendiente en Metricool para las 19:23.
 - (9/12) Paola: el comentario de celia.rotunno (16/11, "Bellas las dos") NO se responde. Ya no listarlo como pendiente ni preguntar por él.
 - (9/12) Paola confirmó: el kermés solar del 8/12 SÍ salió en TikTok (no aparecía en Windsor por demora). Pendiente de Windsor: los otros videos de 4 a 8/12 también deben darse por publicados salvo que ella diga lo contrario.
+- (9/12 noche) La dueña avisó precios mal en la historia de escritorio (media 18034632968690963): eran los viejos. Flyers Candil regenerados con precios de la tienda (mismos nombres de archivo).
