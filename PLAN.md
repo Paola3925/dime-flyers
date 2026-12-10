@@ -206,3 +206,4 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 
 ## (10/12) Manguera solar 20 m SIN STOCK
 La dueña pidió NO sacarla de la tienda, sino ponerle un cartel "SIN STOCK" en el medio de la foto. Hecho en la tienda (producto id 28, lista SIN_STOCK al final del script) y en el flyer deco_solares(.jpg/_estado.jpg) (SIN_STOCK en flyers_deco.py). No promocionar la manguera mientras siga sin stock; cuando la dueña avise que volvió, sacar el cartel en los dos lugares.
+- (10/12, 18:20) La dueña pidió el cartel más suave: ahora es gris clarito con letra gris, sin inclinar (tienda y flyer). También SIN STOCK los posavasos luminosos = "Base adhesiva LED luminosa x10" (tienda id 34; no está en ningún flyer). No promocionarlos hasta que avise que volvieron.

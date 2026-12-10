@@ -55,12 +55,11 @@ def flyer(key):
         m=Image.new('L',(470,440),0); ImageDraw.Draw(m).rounded_rectangle((0,0,469,439),32,fill=255)
         c.paste(card,(x,y),m)
         if k in SIN_STOCK:
-            t='SIN STOCK'; f=bold(64); tw=int(d.textlength(t,font=f))+80; th=120
+            t='SIN STOCK'; f=med(40); tw=int(d.textlength(t,font=f))+70; th=78
             lab=Image.new('RGBA',(tw,th),(0,0,0,0)); ld=ImageDraw.Draw(lab)
-            ld.rounded_rectangle((0,0,tw-1,th-1),18,fill=(214,40,40,255),outline=(255,255,255,255),width=6)
-            ld.text((40,(th-f.size*1.4)/2+4),t,font=f,fill=(255,255,255))
-            lab=lab.rotate(12,expand=True,resample=Image.BICUBIC)
-            c.paste(lab,(x+235-lab.width//2,y+150-lab.height//2),lab)
+            ld.rounded_rectangle((0,0,tw-1,th-1),16,fill=(236,236,236,235))
+            ld.text((35,(th-f.size*1.4)/2+3),t,font=f,fill=(85,85,85))
+            c.paste(lab,(x+235-tw//2,y+150-th//2),lab)
     d.rounded_rectangle((60,1200,1020,1320),30,fill=OR)
     lg=logo.copy(); lg.thumbnail((290,80)); d.rounded_rectangle((78,1214,378,1306),20,fill=CREAM); c.paste(lg,(78+(300-lg.width)//2,1214+(92-lg.height)//2),lg)
     d.text((405,1212),'Pedí por WhatsApp',font=med(30),fill=(20,20,20)); d.text((405,1248),'351 349 8646',font=bold(48),fill=(20,20,20))
