@@ -7,7 +7,7 @@ Promo diciembre: descuento especial pagando en EFECTIVO (no inventar porcentaje)
 ## PRECIOS: MANDA LA TIENDA (corrección de la dueña, 9/12)
 Antes de publicar cualquier precio, verificarlo en la tienda (leer el artifact https://claude.ai/artifact/5dZ5V7nhw8FvUB4SeBL7b7 con la herramienta Artifact). OJO: al final del script de la página hay ajustes que pisan el precio de P.push (p. ej. PRECIOS_CANDIL): vale el precio final que ve el cliente (ejecutar el script o leer esos ajustes). Si este plan y la tienda difieren, vale la tienda. Si no se puede leer la tienda, publicar "Consultá precio".
 Candil vigentes al 9/12: Pipo Mesa y Pinza $48.400, Tablero $66.300, Serena $77.500, Bonnie $62.900, Fiona $33.400, Aki $63.100, Neo $70.400, Softy $27.700, Spicy $28.800, Indu $55.200, Petit $36.300. Los precios Candil que figuran más abajo (26/11) están viejos. La tienda muestra Softy, Spicy e Indu solo en negro y gris.
-Kermés solar: la tienda dice 6 m (flyer actualizado a 6 m); a confirmar con la dueña.
+Kermés solar (confirmado por Paola 10/12): 5 m de guirnalda con lámparas + 1 m de cable hasta el panel solar (6 m en total). En publicaciones decir "5 m" (+1 m de cable al panel), aunque la tienda diga 6 m.
 
 ## Productos y precios de venta (IVA incluido)
 - Colgante Hersh soga y metal: $62.900 (assets/hersh_armado.jpg, hersh_kit.png)

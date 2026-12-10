@@ -68,17 +68,17 @@ if __name__=='__main__':
         f=flyer(k); f.save(f'{HERE}/out/deco_{k}.jpg',quality=95); story(f).save(f'{HERE}/out/deco_{k}_estado.jpg',quality=95)
 
 def hero_kermes(price=None):
-    """Flyer destacado: Kermés solar 6 m con lámparas vintage."""
+    """Flyer destacado: Kermés solar 5 m (+1 m de cable al panel) con lámparas vintage."""
     W,H=1080,1350
     c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
     d.rectangle((60,60,150,66),fill=OR)
     d.text((60,90),'KERMÉS SOLAR',font=bold(88),fill=(255,255,255))
-    d.text((62,200),'Lámparas vintage, 6 metros',font=med(36),fill=(210,210,210))
+    d.text((62,200),'Lámparas vintage, 5 metros',font=med(36),fill=(210,210,210))
     amb=Image.open(D+'kermes_ambiente.png'); prod=Image.open(D+'kermes_producto.png')
     big=cover(amb,500,860); m=Image.new('L',(500,860),0); ImageDraw.Draw(m).rounded_rectangle((0,0,499,859),32,fill=255); c.paste(big,(60,270),m)
     small=contain(prod,430,330); sm=Image.new('L',(430,330),0); ImageDraw.Draw(sm).rounded_rectangle((0,0,429,329),28,fill=255); c.paste(small,(590,270),sm)
     y=640
-    for t,f,col in [('Energía solar',bold(40),(255,255,255)),('Lámparas vintage',med(30),(210,210,210)),('de 6 metros',med(30),(210,210,210)),('para exterior',med(30),(210,210,210))]:
+    for t,f,col in [('Energía solar',bold(40),(255,255,255)),('Lámparas vintage',med(30),(210,210,210)),('5 m + 1 m de cable',med(30),(210,210,210)),('para exterior',med(30),(210,210,210))]:
         d.text((590,y),t,font=f,fill=col); y+=52 if f is not None else 0
     d.text((590,1000),price if price else 'Consultá precio',font=bold(44 if price else 38),fill=OR)
     d.rounded_rectangle((60,1190,1020,1320),30,fill=OR)
