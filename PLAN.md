@@ -212,3 +212,9 @@ La dueña pidió NO sacarla de la tienda, sino ponerle un cartel "SIN STOCK" en 
 Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - 2026-12-10_guirnaldas_formas(.jpg/_estado.jpg): estrellas, gotas y abejas con precio de la tienda al 10/12 (verificar antes de publicar); mariposas, flor de loto y pelotitas "Consultá precio". Sugerido para IG sáb 12/12.
 - 2026-12-10_kermes_modelos(.jpg/_estado.jpg): 3 kermés sin precio (10 m, vintage 5 m, globos 5 m). NO publicar hasta que Paola confirme que los datos de cada modelo están bien.
+
+## Registro (10/12) – Instagram tarde
+- Jue 10/12 feed IG publicado: 2026-12-10_kermes_solar ($67.800, tienda id 76; script flyer_kermes_solar_1012.py; media 18146363767716579) y flyer de la PC 2026-12-10_cortina_solar_3x3 ($41.140, tienda id 112; media 17867992233696989). No repetir kermés ni cortina solar en IG hasta el 14/12 (la historia de kermés prevista para el vie 11/12 NO va).
+- Cola de flyers de la PC todavía sin publicar en IG (1 por día, en el formato del día, verificando antes la tienda): 2026-12-04_cortina_alambre_3x3, 2026-12-09_cascada_led_4m, 2026-12-05_asi_quedo_casa, 2026-12-07_asi_quedo_aplique_cuadro, 2026-12-10_asi_quedo_barberia, 2026-12-10_candil_lo_mas_vendido (solo vertical; precios del sistema de Fidel: NO publicar sin verificarlos en la tienda). Los de fecha 11/12 en adelante van en su día.
+- Los .txt de Candil de la PC tienen ventas y stock internos y el repo es público: avisado a Paola.
+- Comentario 10/12 en el reel del arbolito (gustavogigena59: "Todo un nostálgico"): no es pregunta, sin respuesta. DMs sin permiso (Windsor).
