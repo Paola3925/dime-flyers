@@ -207,3 +207,8 @@ Mar 1/12 historia publicada: 2026-11-26_apliques_estado (Fiona/Aki/Neo). Sin com
 ## (10/12) Manguera solar 20 m SIN STOCK
 La dueña pidió NO sacarla de la tienda, sino ponerle un cartel "SIN STOCK" en el medio de la foto. Hecho en la tienda (producto id 28, lista SIN_STOCK al final del script) y en el flyer deco_solares(.jpg/_estado.jpg) (SIN_STOCK en flyers_deco.py). No promocionar la manguera mientras siga sin stock; cuando la dueña avise que volvió, sacar el cartel en los dos lugares.
 - (10/12, 18:20) La dueña pidió el cartel más suave: ahora es gris clarito con letra gris, sin inclinar (tienda y flyer). También SIN STOCK los posavasos luminosos = "Base adhesiva LED luminosa x10" (tienda id 34; no está en ningún flyer). No promocionarlos hasta que avise que volvieron.
+
+## (10/12) Flyers nuevos desde los videos de Paola
+Fotos reales sacadas de sus videos; script flyers_video_solares.py.
+- 2026-12-10_guirnaldas_formas(.jpg/_estado.jpg): estrellas, gotas y abejas con precio de la tienda al 10/12 (verificar antes de publicar); mariposas, flor de loto y pelotitas "Consultá precio". Sugerido para IG sáb 12/12.
+- 2026-12-10_kermes_modelos(.jpg/_estado.jpg): 3 kermés sin precio (10 m, vintage 5 m, globos 5 m). NO publicar hasta que Paola confirme que los datos de cada modelo están bien.
