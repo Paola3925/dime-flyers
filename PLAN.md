@@ -231,3 +231,8 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Pidió que salga todo (si es largo, fragmentado). 2026-12-11_solares_parte1/2/3.mp4 (script video_solares_partes.py, originales en assets/originales/solares/), con su voz, rótulos y sin precios.
 - YA PROGRAMADOS por Metricool como reel IG + TikTok: parte 1 vie 11/12 20:30 (id 463999840), parte 2 sáb 12/12 19:30 (id 463999886), parte 3 lun 14/12 19:30 (id 463999926). La tarea de TikTok NO debe programar otro video el 12 ni el 14/12.
 - Confirmado por Paola (11/12): tiene la cortina de 4 m en DOS versiones, solar y directa 220 V. La parte 2 está bien. En la tienda solo está la de 220 V (id 111, $23.000): falta precio de la solar para cargarla.
+
+## Registro (11/12 noche) – Instagram
+- Vie 11/12 historia IG publicada (media 18130354807931930): 2026-12-11_lamparas_led_estado (precios del sistema de Fidel, verificados por Paola el 10/12). No repetir lámparas LED en IG hasta el 15/12.
+- Flyer de la PC 2026-12-11_candil_tortuga_led_12w NO publicado: precio $12.771,89 del sistema de Fidel (no está en la tienda ni tiene la excepción de Paola) y dice "DISPONIBLE EN EL LOCAL"; su .txt trae stock interno en repo público. Pendiente de OK de Paola.
+- Comentarios IG (3 días): solo el de gustavogigena59 en el reel del arbolito (sin pregunta, sin respuesta). DMs sin permiso.
