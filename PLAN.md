@@ -226,3 +226,8 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Windsor no muestra los videos de veladores infantiles, barbería, casa ni aplique (4 a 7/12), aunque sí los posteriores: quizás no se subieron (sin confirmar).
 - (11/12) Paola reiteró: los videos de TikTok los subo YO. No preguntarle si subió videos; verificarlo en Windsor y Metricool.
 - Verificado 11/12 en Windsor y en Metricool: veladores_infantiles, barberia_barral, casa_asi_quedo y aplique_cuadrado NO figuran publicados en TikTok. Quedan disponibles para programar en los próximos días (reemplaza la nota del 9/12 de darlos por publicados). Revisar precios en la tienda antes (veladores infantiles).
+
+## (11/12) Videos nuevos de Paola: kermés y luces solares en 3 partes
+- Pidió que salga todo (si es largo, fragmentado). 2026-12-11_solares_parte1/2/3.mp4 (script video_solares_partes.py, originales en assets/originales/solares/), con su voz, rótulos y sin precios.
+- YA PROGRAMADOS por Metricool como reel IG + TikTok: parte 1 vie 11/12 20:30 (id 463999840), parte 2 sáb 12/12 19:30 (id 463999886), parte 3 lun 14/12 19:30 (id 463999926). La tarea de TikTok NO debe programar otro video el 12 ni el 14/12.
+- Pendiente de confirmar: en el video la cortina de 4 m x 0,60 aparece como solar; en la tienda (id 111) figura a 220 V.
