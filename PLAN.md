@@ -254,3 +254,7 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 
 ## Registro (13/12) – Instagram
 - Dom 13/12: sin publicación en IG (domingo). Sin comentarios nuevos en las últimas 24 h; DMs sin permiso (Windsor). Recordado subir foto del local al estado de WhatsApp.
+
+## Registro (14/12) – TikTok
+- TikTok lun 14/12: ya estaba programado por Metricool a las 19:30 (id 463999926, reel IG + TikTok) 2026-12-11_solares_parte3.mp4, sin precios; revisado: no muestra productos marcados SIN STOCK en la tienda (hoy solo manguera solar y posavasos). No se programó otro video. Para el mar 15/12 no hay nada programado. Candidatos: cortina_alambre_3x3 (verificar precio en tienda), aplique_cuadrado, barberia_barral, o video nuevo de Paola/Diego.
+- Seguimiento TikTok (14/12, Windsor puede venir atrasado): casa_asi_quedo (13/12) 87 vistas, 1 like, 0 comentarios, 2,34 s promedio, 4,5% completo. Solares parte 2 (12/12) 307 vistas, 5 likes, 5,17 s, 1,4%. Kermés parte 1 (11/12) 174 vistas, 1 like, 3,48 s. Mejor de 14 días: arbolito (9/12) 391 vistas, 11 likes, 4,27 s, 3,1%. 39 seguidores (38 el 1/12), bio link 0 clics, vistas de perfil 0 del 6 al 12/12. Vistas diarias 10/12: 536, 11/12: 198, 12/12: 316 (13/12 sin datos). Actividad de seguidores (7-13/12): 18 y 2 h, 22-23 h, 19 y 0 h. Sin comentarios nuevos.
