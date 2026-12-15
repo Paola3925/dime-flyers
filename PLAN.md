@@ -271,3 +271,4 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 ## Registro (15/12) – Instagram
 - Mar 15/12 historia IG: 2026-12-15_veladores_recargables_estado (propio: Softy $27.700, Indu $55.200, Spicy $28.800, todos negros; precios finales de la tienda leídos hoy, ajustes PRECIOS_CANDIL incluidos; script flyer_veladores_recargables_1512.py). Feed 1080x1350: 2026-12-15_veladores_recargables.jpg. No repetir veladores recargables hasta el 19/12.
 - Flyer de la PC 2026-12-15_candil_dicroica_7w_angulo_cerrado NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase; en la tienda esa leyenda es de la dicroica ángulo abierto). Precio $2.959,04 coincide con la tienda (id 117). Queda en cola para decisión de Paola.
+- Publicada historia IG mar 15/12 (media 18130295485960839): 2026-12-15_veladores_recargables_estado. Sin comentarios nuevos en 24 h (único: 10/12, comentario de afecto, sin pregunta); DMs sin permiso (Windsor).
