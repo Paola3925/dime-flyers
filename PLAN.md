@@ -280,3 +280,8 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 ## Pedido de la dueña (15/12): ampliar temas con productos de la tienda
 - Para los flyers de TikTok e Instagram, sacar productos de TODA la tienda, no solo decoración y Candil: lámparas de pie, artículos de electricidad (tomas, llaves, cables, etc.), y cualquier categoría que tenga productos. Variar de categoría día a día.
 - Siempre con precio final leído en la tienda (ver PRECIOS) y sin repetir producto en 3 días. Si un producto no tiene foto usable en assets/, usar la imagen de la tienda o un flyer sin foto grande con nombre y precio.
+
+## Registro (16/12) – Instagram
+- Mié 16/12, dos historias IG: 2026-12-16_zapatillas_fiestas_estado (propio: zapatillas Star's 4 tomas $16.890, TOP 4 tomas $21.435, TOP 6 tomas $26.035, con interruptor y cable; tienda ids 324/326/328 leídos hoy; script flyer_zapatillas_1612.py; media 18115201676212324) y 2026-12-16_candil_monovolumen_balcony_tall_estado (PC, $9.554,21, tienda id 135 verificado hoy; media 18249027085316507). No repetir zapatillas ni Balcony Tall hasta el 20/12.
+- Dueña (16/12): estrellas solares SIN STOCK en la tienda (regla agregada en SIN_STOCK por nombre estrella+solar). No usarlas en flyers/videos. La tienda cambia siempre: leerla antes de cada publicación, sin excepción.
+- Cola PC: dicroica ángulo cerrado (15/12, "lo más vendido"), bipin G9 (17/12), Gallery I (18/12), AR111 (19/12), cortina_alambre_3x3, cascada_led_4m, asi_quedo_*.
