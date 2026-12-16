@@ -18,7 +18,7 @@ def flyer():
     center(d,660,'abrimos de',med(52),(90,90,90))
     center(d,740,'10 a 13 h',bold(130),(222,118,10))
     center(d,990,'Pagando en EFECTIVO tenés descuento especial',bold(32),OR)
-    center(d,1050,'Compras online: tinyurl.com/Dimeilumina',med(30),(215,215,215))
+    center(d,1050,'Compras online: www.dimeiluminacion.com.ar',med(30),(215,215,215))
     d.rounded_rectangle((60,1150,1020,1316),30,fill=OR)
     lg=logo.copy(); lg.thumbnail((280,86)); d.rounded_rectangle((78,1170,378,1296),20,fill=CREAM); c.paste(lg,(78+(300-lg.width)//2,1170+(126-lg.height)//2),lg)
     d.text((415,1168),'Pedí por WhatsApp',font=med(30),fill=DARK); d.text((415,1204),'351 349 8646',font=bold(50),fill=DARK)
