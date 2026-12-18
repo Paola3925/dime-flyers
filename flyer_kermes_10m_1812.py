@@ -11,8 +11,8 @@ def cover(path,w,h):
     x=(im.width-w)//2; y=(im.height-h)//2; return im.crop((x,y,x+w,y+h))
 W,H=1080,1350; c=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(c)
 d.rectangle((60,50,150,56),fill=OR)
-d.text((60,70),'KERMÉS 10 METROS',font=bold(84),fill=(255,255,255))
-d.text((62,176),'Luces de colores y luz cálida, con control remoto',font=med(32),fill=(210,210,210))
+d.text((60,70),'KERMÉS SOLAR 10 M',font=bold(84),fill=(255,255,255))
+d.text((62,176),'Panel solar o carga USB · RGB, cálida y fría · Control remoto',font=med(28),fill=(210,210,210))
 for k,(f,x) in enumerate([('kermes10m_colores.jpg',60),('kermes10m_calida.jpg',552)]):
     card=cover(f'{HERE}/assets/deco/{f}',468,560); c.paste(card,(x,240),rmask(card.size,32))
 d.rounded_rectangle((60,830,1020,1010),36,fill=OR)
