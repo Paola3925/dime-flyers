@@ -330,5 +330,5 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Después de eso NO programar más por Metricool hasta enero. Probar TikTok por Windsor (tiktok_organic_create_video_post) con el próximo video; si no hay permiso de publicación, avisar a Paola.
 
 ## Registro (19/12 18:45) – Instagram
-- Sáb 19/12 historia IG: 2026-12-19_lampara_led_ar111_estado (propio: lámpara LED AR111 12 W Candil $8.328,53; tienda id 119 leída hoy, sin ajustes que la pisen; script flyer_ar111_1912.py; foto assets/candil/lampara_ar111_12w.jpg). Feed 1080x1350: 2026-12-19_lampara_led_ar111.jpg. No repetir AR111 hasta el 23/12.
+- Sáb 19/12 historia IG (media 18119893343122543) publicada: 2026-12-19_lampara_led_ar111_estado (propio: lámpara LED AR111 12 W Candil $8.328,53; tienda id 119 leída hoy, sin ajustes que la pisen; script flyer_ar111_1912.py; foto assets/candil/lampara_ar111_12w.jpg). Feed 1080x1350: 2026-12-19_lampara_led_ar111.jpg. No repetir AR111 hasta el 23/12.
 - Flyer de la PC 2026-12-19_candil_ar111_12w NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase) y el link viejo tinyurl; precio $8.328,53 coincide con la tienda. Se reemplazó por el flyer propio.
