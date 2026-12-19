@@ -328,3 +328,7 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Metricool plan gratis: 20 publicaciones/mes; en diciembre ya van 17 (aviso de Metricool 18/12). Facebook/Instagram salen por Windsor (no cuentan); lo que cuenta es TikTok (1/día) y los reels IG+TikTok programados por Metricool (cuentan doble).
 - Con las 3 que quedan (OK de Paola 19/12): TikTok sáb 19/12 19:15 kermés 10 m (id 474424551), dom 20/12 19:15 cortina alambre 3x3 $20.600 (id 476121491) y lun 21/12 19:15 cortina solar 3x3 $41.140 (id 476121516). Videos 2026-12-20_cortina_alambre_3x3.mp4 y 2026-12-21_cortina_solar_3x3.mp4 (de la PC, con la web www.dimeiluminacion.com.ar en lugar de tinyurl; precios verificados en tienda ids 113/112).
 - Después de eso NO programar más por Metricool hasta enero. Probar TikTok por Windsor (tiktok_organic_create_video_post) con el próximo video; si no hay permiso de publicación, avisar a Paola.
+
+## Registro (19/12 18:45) – Instagram
+- Sáb 19/12 historia IG: 2026-12-19_lampara_led_ar111_estado (propio: lámpara LED AR111 12 W Candil $8.328,53; tienda id 119 leída hoy, sin ajustes que la pisen; script flyer_ar111_1912.py; foto assets/candil/lampara_ar111_12w.jpg). Feed 1080x1350: 2026-12-19_lampara_led_ar111.jpg. No repetir AR111 hasta el 23/12.
+- Flyer de la PC 2026-12-19_candil_ar111_12w NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase) y el link viejo tinyurl; precio $8.328,53 coincide con la tienda. Se reemplazó por el flyer propio.
