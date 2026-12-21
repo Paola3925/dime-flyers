@@ -339,3 +339,8 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 
 ## Registro (20/12) – Instagram
 - Dom 20/12: sin publicación en IG (domingo). Sin flyers de la PC con fecha de hoy (solo el mp4 de TikTok ya programado). Comentarios IG últimas 24-72 h: ninguno. DMs sin permiso (Windsor). Recordado subir foto del local al estado de WhatsApp.
+
+## Registro (21/12) – TikTok
+- TikTok lun 21/12: ya estaba programado por Metricool a las 19:15 (id 476121516, autoPublish, estado PENDING a la mañana) 2026-12-21_cortina_solar_3x3.mp4. Tienda leída hoy: id 112 sigue en $41.140 y no está SIN STOCK (SIN_STOCK hoy: ids 28, 34, 66, 77); coincide con el video y el texto. No se programó otro video.
+- Seguimiento TikTok (21/12, Windsor puede venir atrasado): cortina alambre (20/12) 94 vistas, 0 likes, 0 comentarios, 3,04 s promedio, 0,8% completo (sí salió). Kermés 10 m (19/12) 192 vistas, 4 likes, 3,87 s, 2,1%. Mejores de 14 días: arbolito (9/12) 392 vistas, 11 likes; solares parte 2 (12/12) 382 vistas, 7 likes, 5,45 s; mayor tiempo mirado: solares parte 3 (14/12) 6,05 s. Seguidores 41 (39 el 7/12, +2). Bio link 0 clics, vistas de perfil 3 el 13/12, resto 0. Actividad (14-21/12): 1, 19, 2, 17-18 h. Sin comentarios en los últimos 14 días.
+- Del 22 al 24/12: Metricool sin cupo. Windsor muestra la acción create_video_post para TikTok, sin probar; publica en el momento (no programa) y puede rechazar la URL de GitHub por dominio no verificado. No usar los .mp4 candil de la PC ("lo más vendido").
