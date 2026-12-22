@@ -356,3 +356,7 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 ## Aviso de la dueña (22/12)
 - Hay UN flyer con '15% off' (publicado hoy en sus estados de WhatsApp) para UN solo producto: el 15% aplica solo a ese producto, nada más. Todo lo demás sigue igual: 'descuento especial pagando en efectivo', sin porcentaje. La PC lo va a subir al repo con nombre AAAA-MM-DD_tema.jpg (+ _estado.jpg). Cuando aparezca: verificar producto y precio en la tienda, publicarlo respetando el formato del día, y NO extender el 15% a otros productos ni captions.
 - Pendiente: video donde habla Paola, para el miércoles 23/12 (antes de las fiestas, reel IG con Windsor create_video_post), y otro video para el 31/12. Aún no están en el repo (revisado 22/12); esperar que la PC los suba con fecha en el nombre.
+
+## Registro (22/12) – Instagram
+- Mar 22/12 historia IG: 2026-12-22_lamparas_escritorio_estado (propio: Pipo Mesa/Pinza $48.400, Tablero $66.300, Serena $77.500; tienda leída hoy, PRECIOS_CANDIL coincide, ids 79-82 sin SIN STOCK). Feed: 2026-12-22_lamparas_escritorio.jpg. No repetir hasta el 26/12.
+- Flyer de la PC 2026-12-22_candil_lampara_e27_9w NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase) y trae el link viejo tinyurl; precio $2.689,71 coincide con la tienda (id 120).
