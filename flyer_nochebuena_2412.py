@@ -1,0 +1,22 @@
+# Flyer jue 24/12: saludo de Nochebuena + horarios (sin precios). Horarios: 24 y 31 hasta 13 h; 25, 1 y 2 cerrado (dato del flyer de la PC del 22/12).
+from PIL import Image, ImageDraw
+from flyers_deco import story, HERE, bold, med, logo, OR, CREAM, BG, cover
+c = Image.new('RGB',(1080,1350),BG); d = ImageDraw.Draw(c)
+d.rectangle((60,60,150,66),fill=OR)
+d.text((60,90),'FELICES FIESTAS',font=bold(88),fill=(255,255,255))
+d.text((62,200),'Que tengas una Nochebuena hermosa',font=med(36),fill=(210,210,210))
+amb = Image.open(HERE+'/assets/deco/kermes_ambiente.png').convert('RGB')
+big = cover(amb,960,640); m = Image.new('L',(960,640),0); ImageDraw.Draw(m).rounded_rectangle((0,0,959,639),32,fill=255); c.paste(big,(60,270),m)
+d.text((60,950),'Horarios de las fiestas',font=bold(44),fill=OR)
+d.text((60,1020),'Jueves 31/12: abierto hasta las 13 h',font=med(36),fill=(255,255,255))
+d.text((60,1070),'Viernes 25/12, 1 y 2 de enero: cerrado',font=med(36),fill=(255,255,255))
+d.text((60,1125),'Gracias por elegirnos este año.',font=med(30),fill=(210,210,210))
+d.rounded_rectangle((60,1190,1020,1320),30,fill=OR)
+d.rounded_rectangle((78,1206,378,1304),20,fill=CREAM)
+lg = logo.copy(); lg.thumbnail((290,80))
+c.paste(lg,(78+(300-lg.width)//2,1206+(98-lg.height)//2),lg)
+d.text((408,1200),'Escribinos por WhatsApp',font=med(28),fill=(20,20,20))
+d.text((408,1232),'351 349 8646',font=bold(48),fill=(20,20,20))
+d.text((408,1286),'Recta Martinoli 8791 · Córdoba',font=med(23),fill=(20,20,20))
+c.save(HERE+'/2026-12-24_nochebuena_horarios.jpg',quality=93)
+story(c,'FELICES FIESTAS').save(HERE+'/2026-12-24_nochebuena_horarios_estado.jpg',quality=93)
