@@ -379,3 +379,4 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 ## Registro (24/12) – Instagram
 - Jue 24/12 feed IG: 2026-12-24_nochebuena_horarios (propio: saludo de Nochebuena + horarios 31/12 hasta 13 h; 25/12, 1 y 2/1 cerrado; sin precios; script flyer_nochebuena_2412.py). Vertical: 2026-12-24_nochebuena_horarios_estado.jpg.
 - Flyer de la PC 2026-12-24_candil_lampara_e27_15w NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase) y trae el link viejo tinyurl; precio $3.229,16 coincide con la tienda (id 121). Su .txt trae stock interno en repo público.
+- Publicado jue 24/12 feed IG (media 18198482938399797): 2026-12-24_nochebuena_horarios (propio, sin precios). Comentarios IG últimas 24 h: ninguno (único en 30 días: 10/12, comentario de afecto sin pregunta). DMs sin permiso (Windsor). Para el estado de WhatsApp: https://raw.githubusercontent.com/Paola3925/dime-flyers/main/2026-12-24_nochebuena_horarios_estado.jpg
