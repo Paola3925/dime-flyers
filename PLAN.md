@@ -380,3 +380,8 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Jue 24/12 feed IG: 2026-12-24_nochebuena_horarios (propio: saludo de Nochebuena + horarios 31/12 hasta 13 h; 25/12, 1 y 2/1 cerrado; sin precios; script flyer_nochebuena_2412.py). Vertical: 2026-12-24_nochebuena_horarios_estado.jpg.
 - Flyer de la PC 2026-12-24_candil_lampara_e27_15w NO publicado: dice "LO MÁS VENDIDO" (Paola pidió sacar esa frase) y trae el link viejo tinyurl; precio $3.229,16 coincide con la tienda (id 121). Su .txt trae stock interno en repo público.
 - Publicado jue 24/12 feed IG (media 18198482938399797): 2026-12-24_nochebuena_horarios (propio, sin precios). Comentarios IG últimas 24 h: ninguno (único en 30 días: 10/12, comentario de afecto sin pregunta). DMs sin permiso (Windsor). Para el estado de WhatsApp: https://raw.githubusercontent.com/Paola3925/dime-flyers/main/2026-12-24_nochebuena_horarios_estado.jpg
+
+## Registro (26/12) – Instagram (pedido directo de la dueña)
+- Sáb 26/12 reel publicado (media 18666695353057183): 2026-12-26_baw_probador_tomacorrientes_como_se_usa.mp4 (video de la PC, bajado de Drive; BAW PRT220LT1, cód. Fidel 010409, $36.648,65 leído en Fidel por la PC; el producto NO está en la tienda interna, verificar). Flyers propios en el repo: 2026-12-30_baw_probador_tomacorrientes(.jpg/_estado.jpg) aún sin publicar.
+- Windsor (26/12): se deseleccionaron Facebook, Google y TikTok para quedar dentro del plan gratuito (1 cuenta); solo Instagram activo. Reactivarlos en la app de Windsor si se quieren usar (Instagram quedaría bloqueado salvo plan Standard).
+- Alcance IG (nov-dic): posts de feed 25-50 personas; reels 9/12 (892) y 6/12 (253) los mejores. Plan enero: más reels, preguntas en captions, variar horarios.
