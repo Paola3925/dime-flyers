@@ -1,0 +1,4 @@
+2026-12-30_baw_probador_tomacorrientes - Fidel 010409, BAW PRT220LT1
+Precio final con IVA $36.648,65 (leido en Fidel por la PC; el producto NO esta en la tienda web interna, verificar)
+Norma IRAM 2071 10 A, 220 V. Detecta falta de fase/neutro/tierra, inversiones, prueba diferencial.
+Foto y ficha: bawelectric.com
