@@ -385,3 +385,6 @@ Fotos reales sacadas de sus videos; script flyers_video_solares.py.
 - Sáb 26/12 reel publicado (media 18666695353057183): 2026-12-26_baw_probador_tomacorrientes_como_se_usa.mp4 (video de la PC, bajado de Drive; BAW PRT220LT1, cód. Fidel 010409, $36.648,65 leído en Fidel por la PC; el producto NO está en la tienda interna, verificar). Flyers propios en el repo: 2026-12-30_baw_probador_tomacorrientes(.jpg/_estado.jpg) aún sin publicar.
 - Windsor (26/12): se deseleccionaron Facebook, Google y TikTok para quedar dentro del plan gratuito (1 cuenta); solo Instagram activo. Reactivarlos en la app de Windsor si se quieren usar (Instagram quedaría bloqueado salvo plan Standard).
 - Alcance IG (nov-dic): posts de feed 25-50 personas; reels 9/12 (892) y 6/12 (253) los mejores. Plan enero: más reels, preguntas en captions, variar horarios.
+
+## Registro (31/12) – Resumen de fin de año (pedido directo de la dueña)
+- Reel IG publicado 31/12 (media 18127537327940497): 2026-12-31_resumen_2026_v6.mp4 (71 s, mix de tomas + voces originales, "pi" en mala palabra de Diego, retoque suave de piel de Paola en el cierre a pedido suyo, sin precios, etiqueta de IA por los clips de capibaras). TikTok programado en Metricool 31/12 19:30 (id 496442776). La dueña aprobó publicar y subir al repo público. Versiones v2 a v5 no se subieron.
